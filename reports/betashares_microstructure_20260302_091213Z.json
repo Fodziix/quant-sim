@@ -1,0 +1,846 @@
+{
+  "generated_at_utc": "2026-03-02T09:12:13.697222+00:00",
+  "num_funds": 102,
+  "num_errors": 0,
+  "num_with_nav": 102,
+  "num_with_spread": 73,
+  "num_with_premium": 102,
+  "num_with_live_inav": 14,
+  "num_with_live_premium": 14,
+  "num_with_lag": 102,
+  "median_spread_bps": 155.03875968992185,
+  "p90_spread_bps": 579.2984428132677,
+  "median_abs_premium_to_nav_pct": 0.3878802927817393,
+  "median_abs_premium_to_live_inav_pct": 0.17681645445651872,
+  "num_locked_market": 0,
+  "num_crossed_market": 0,
+  "bucket_stats": {
+    "afternoon": {
+      "count": 20,
+      "median_spread_bps": 379.31930371525095,
+      "median_abs_premium_to_nav_pct": 0.3302185679713465
+    },
+    "close_window": {
+      "count": 75,
+      "median_spread_bps": 140.86159211813623,
+      "median_abs_premium_to_nav_pct": 0.4916018025399427
+    },
+    "midday": {
+      "count": 4,
+      "median_spread_bps": 906.2272837412169,
+      "median_abs_premium_to_nav_pct": 0.40815482590356167
+    },
+    "post_close": {
+      "count": 3,
+      "median_spread_bps": 155.03875968992185,
+      "median_abs_premium_to_nav_pct": 0.05254860746191081
+    }
+  },
+  "top_widest_spread_bps": [
+    {
+      "ticker": "EXUS",
+      "title": "Global Shares Ex US ETF",
+      "spread_bps": 2405.3988912991076,
+      "price": 36.51,
+      "bid": 36.5,
+      "ask": 46.48,
+      "trade_count": 141,
+      "volume": 24568,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "GAME",
+      "title": "Video Games and Esports ETF",
+      "spread_bps": 1604.938271604938,
+      "price": 14.96,
+      "bid": 14.9,
+      "ask": 17.5,
+      "trade_count": 58,
+      "volume": 11243,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "DZZF",
+      "title": "Ethical Diversified High Growth ETF",
+      "spread_bps": 1085.020242914979,
+      "price": 29.46,
+      "bid": 29.2,
+      "ask": 32.55,
+      "trade_count": 49,
+      "volume": 8091,
+      "last_trade_time": "2026-03-02 15:43:27"
+    },
+    {
+      "ticker": "GGFD",
+      "title": "Geared Long US Treasury Bond Currency Hedged Complex ETF",
+      "spread_bps": 906.2272837412169,
+      "price": 21.48,
+      "bid": 19.7,
+      "ask": 21.57,
+      "trade_count": 4,
+      "volume": 466,
+      "last_trade_time": "2026-03-02 13:17:10"
+    },
+    {
+      "ticker": "QBTC",
+      "title": "Bitcoin ETF",
+      "spread_bps": 677.34313468102,
+      "price": 18.4,
+      "bid": 18.4,
+      "ask": 19.69,
+      "trade_count": 129,
+      "volume": 10877,
+      "last_trade_time": "2026-03-02 15:59:51"
+    },
+    {
+      "ticker": "BNDS",
+      "title": "Betashares Western Asset Australian Bond Active ETF",
+      "spread_bps": 616.0843498035966,
+      "price": 23.49,
+      "bid": 23.44,
+      "ask": 24.93,
+      "trade_count": 103,
+      "volume": 33869,
+      "last_trade_time": "2026-03-02 15:54:56"
+    },
+    {
+      "ticker": "UTIP",
+      "title": "Inflation-Protected U.S. Treasury Bond Currency Hedged ETF",
+      "spread_bps": 594.6791862284817,
+      "price": 26.22,
+      "bid": 24.8,
+      "ask": 26.32,
+      "trade_count": 34,
+      "volume": 23400,
+      "last_trade_time": "2026-03-02 15:42:01"
+    },
+    {
+      "ticker": "AGVT",
+      "title": "Australian Government Bond ETF",
+      "spread_bps": 556.2273276904467,
+      "price": 41.53,
+      "bid": 40.2,
+      "ask": 42.5,
+      "trade_count": 205,
+      "volume": 33257,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "QFN",
+      "title": "Australian Financials Sector ETF",
+      "spread_bps": 540.5405405405405,
+      "price": 18.42,
+      "bid": 18,
+      "ask": 19,
+      "trade_count": 27,
+      "volume": 1813411,
+      "last_trade_time": "2026-03-02 14:48:52"
+    },
+    {
+      "ticker": "CRYP",
+      "title": "Crypto Innovators ETF",
+      "spread_bps": 515.2979066022549,
+      "price": 6.06,
+      "bid": 6.05,
+      "ask": 6.37,
+      "trade_count": 237,
+      "volume": 138881,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "EX20",
+      "title": "Australian Ex-20 Portfolio Diversifier ETF",
+      "spread_bps": 484.94983277591973,
+      "price": 23.8,
+      "bid": 23.34,
+      "ask": 24.5,
+      "trade_count": 153,
+      "volume": 23056,
+      "last_trade_time": "2026-03-02 15:14:25"
+    },
+    {
+      "ticker": "CFLO",
+      "title": "Global Cash Flow Kings ETF",
+      "spread_bps": 457.8447794528198,
+      "price": 18.09,
+      "bid": 17.5,
+      "ask": 18.32,
+      "trade_count": 23,
+      "volume": 2841,
+      "last_trade_time": "2026-03-02 15:11:29"
+    },
+    {
+      "ticker": "AUDS",
+      "title": "Strong Australian Dollar Complex ETF",
+      "spread_bps": 408.738548273432,
+      "price": 7.05,
+      "bid": 6.95,
+      "ask": 7.24,
+      "trade_count": 53,
+      "volume": 54521,
+      "last_trade_time": "2026-03-02 15:50:27"
+    },
+    {
+      "ticker": "INCM",
+      "title": "S&#038;P Global High Dividend Aristocrats ETF",
+      "spread_bps": 408.16326530612275,
+      "price": 19.28,
+      "bid": 19.2,
+      "ask": 20,
+      "trade_count": 71,
+      "volume": 4286,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "DBBF",
+      "title": "Ethical Diversified Balanced ETF",
+      "spread_bps": 392.156862745098,
+      "price": 25.6,
+      "bid": 25,
+      "ask": 26,
+      "trade_count": 6,
+      "volume": 178,
+      "last_trade_time": "2026-03-02 14:22:50"
+    },
+    {
+      "ticker": "JNDQ",
+      "title": "Nasdaq Next Gen 100 ETF",
+      "spread_bps": 380.79914186108925,
+      "price": 18.33,
+      "bid": 18.29,
+      "ask": 19,
+      "trade_count": 20,
+      "volume": 942,
+      "last_trade_time": "2026-03-02 15:14:13"
+    },
+    {
+      "ticker": "QETH",
+      "title": "Ethereum ETF",
+      "spread_bps": 379.31930371525095,
+      "price": 19.35,
+      "bid": 18.88,
+      "ask": 19.61,
+      "trade_count": 51,
+      "volume": 9253,
+      "last_trade_time": "2026-03-02 15:10:04"
+    },
+    {
+      "ticker": "F100",
+      "title": "FTSE 100 ETF",
+      "spread_bps": 373.2303732303733,
+      "price": 15.4,
+      "bid": 15.25,
+      "ask": 15.83,
+      "trade_count": 213,
+      "volume": 81422,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "CLDD",
+      "title": "Cloud Computing ETF",
+      "spread_bps": 338.98305084745726,
+      "price": 10.18,
+      "bid": 10.15,
+      "ask": 10.5,
+      "trade_count": 43,
+      "volume": 16073,
+      "last_trade_time": "2026-03-02 15:26:27"
+    },
+    {
+      "ticker": "ERTH",
+      "title": "Climate Change Innovation ETF",
+      "spread_bps": 321.4807598636143,
+      "price": 10.12,
+      "bid": 10.1,
+      "ask": 10.43,
+      "trade_count": 45,
+      "volume": 3069,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "BEAR",
+      "title": "Australian Equities Bear Complex ETF",
+      "spread_bps": 308.555399719496,
+      "price": 7.06,
+      "bid": 7.02,
+      "ask": 7.24,
+      "trade_count": 26,
+      "volume": 35925,
+      "last_trade_time": "2026-03-02 15:39:33"
+    },
+    {
+      "ticker": "HGBL",
+      "title": "Global Shares Currency Hedged ETF",
+      "spread_bps": 290.40644220404624,
+      "price": 78.61,
+      "bid": 77.71,
+      "ask": 80,
+      "trade_count": 657,
+      "volume": 87766,
+      "last_trade_time": "2026-03-02 15:59:53"
+    },
+    {
+      "ticker": "USD",
+      "title": "U.S. Dollar ETF",
+      "spread_bps": 283.6879432624116,
+      "price": 14.14,
+      "bid": 13.9,
+      "ask": 14.3,
+      "trade_count": 7,
+      "volume": 1741,
+      "last_trade_time": "2026-03-02 15:15:58"
+    },
+    {
+      "ticker": "FUEL",
+      "title": "Betashares Global Energy Companies Currency Hedged ETF",
+      "spread_bps": 262.2169249106086,
+      "price": 8.28,
+      "bid": 8.28,
+      "ask": 8.5,
+      "trade_count": 1082,
+      "volume": 1110771,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "DGGF",
+      "title": "Ethical Diversified Growth ETF",
+      "spread_bps": 253.7151141718024,
+      "price": 27.27,
+      "bid": 27.24,
+      "ask": 27.94,
+      "trade_count": 11,
+      "volume": 2784,
+      "last_trade_time": "2026-03-02 16:10:05"
+    }
+  ],
+  "top_abs_premium_to_nav_pct": [
+    {
+      "ticker": "BBOZ",
+      "title": "Australian Equities Strong Bear Complex ETF",
+      "premium_to_nav_pct": 44.14597060314242,
+      "price": 28.44,
+      "nav_unit": 19.73,
+      "spread_bps": null,
+      "trade_count": 122,
+      "last_trade_time": "2024-06-07 16:00:00"
+    },
+    {
+      "ticker": "OOO",
+      "title": "Crude Oil Index Currency Hedged Complex ETF",
+      "premium_to_nav_pct": 6.375838926174504,
+      "price": 6.34,
+      "nav_unit": 5.96,
+      "spread_bps": 94.1915227629521,
+      "trade_count": 1811,
+      "last_trade_time": "2026-03-02 16:12:36"
+    },
+    {
+      "ticker": "ARMR",
+      "title": "Global Defence ETF",
+      "premium_to_nav_pct": 4.169825625473855,
+      "price": 27.48,
+      "nav_unit": 26.38,
+      "spread_bps": 152.22906850308144,
+      "trade_count": 507,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "QAU",
+      "title": "Gold Bullion Currency Hedged ETF",
+      "premium_to_nav_pct": 3.3560311284046795,
+      "price": 42.5,
+      "nav_unit": 41.12,
+      "spread_bps": 154.67541598312553,
+      "trade_count": 493,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "QETH",
+      "title": "Ethereum ETF",
+      "premium_to_nav_pct": 3.090037293553549,
+      "price": 19.35,
+      "nav_unit": 18.77,
+      "spread_bps": 379.31930371525095,
+      "trade_count": 51,
+      "last_trade_time": "2026-03-02 15:10:04"
+    },
+    {
+      "ticker": "FUEL",
+      "title": "Betashares Global Energy Companies Currency Hedged ETF",
+      "premium_to_nav_pct": 2.7295285359801413,
+      "price": 8.28,
+      "nav_unit": 8.06,
+      "spread_bps": 262.2169249106086,
+      "trade_count": 1082,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "QBTC",
+      "title": "Bitcoin ETF",
+      "premium_to_nav_pct": 2.3928770172509717,
+      "price": 18.4,
+      "nav_unit": 17.97,
+      "spread_bps": 677.34313468102,
+      "trade_count": 129,
+      "last_trade_time": "2026-03-02 15:59:51"
+    },
+    {
+      "ticker": "IIND",
+      "title": "India Quality ETF",
+      "premium_to_nav_pct": -2.2265246853823806,
+      "price": 10.1,
+      "nav_unit": 10.33,
+      "spread_bps": 157.94669299111564,
+      "trade_count": 137,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "GGUS",
+      "title": "Geared US Equities Currency Hedged Complex ETF",
+      "premium_to_nav_pct": -2.0624631703005214,
+      "price": 49.86,
+      "nav_unit": 50.91,
+      "spread_bps": 127.54085292945408,
+      "trade_count": 203,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "BNKS",
+      "title": "Global Banks Currency Hedged ETF",
+      "premium_to_nav_pct": -1.9920318725099584,
+      "price": 12.3,
+      "nav_unit": 12.55,
+      "spread_bps": 64.82982171799033,
+      "trade_count": 258,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "RBTZ",
+      "title": "Global Robotics and Artificial Intelligence ETF",
+      "premium_to_nav_pct": -1.9292604501607746,
+      "price": 15.25,
+      "nav_unit": 15.55,
+      "spread_bps": 246.59312134977222,
+      "trade_count": 340,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "BBUS",
+      "title": "US Equities Strong Bear Currency Hedged Complex ETF",
+      "premium_to_nav_pct": 1.7888460189407152,
+      "price": 29.02,
+      "nav_unit": 28.51,
+      "spread_bps": 30.997072498708413,
+      "trade_count": 177,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "MNRS",
+      "title": "Global Gold Miners Currency Hedged ETF",
+      "premium_to_nav_pct": 1.7586712261846493,
+      "price": 20.83,
+      "nav_unit": 20.47,
+      "spread_bps": 143.88489208633126,
+      "trade_count": 824,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "HJPN",
+      "title": "Japan Currency Hedged ETF",
+      "premium_to_nav_pct": -1.5302727877578137,
+      "price": 29.6,
+      "nav_unit": 30.06,
+      "spread_bps": 137.83829214994122,
+      "trade_count": 203,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "ROYL",
+      "title": "Global Royalties ETF",
+      "premium_to_nav_pct": 1.4893617021276562,
+      "price": 14.31,
+      "nav_unit": 14.1,
+      "spread_bps": null,
+      "trade_count": 94,
+      "last_trade_time": "2026-03-02 15:58:32"
+    },
+    {
+      "ticker": "HEUR",
+      "title": "Europe Currency Hedged ETF",
+      "premium_to_nav_pct": -1.4207650273224126,
+      "price": 18.04,
+      "nav_unit": 18.3,
+      "spread_bps": 72.04211692989692,
+      "trade_count": 71,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "BEMG",
+      "title": "MSCI Emerging Markets Complex ETF",
+      "premium_to_nav_pct": -1.4028056112224463,
+      "price": 34.44,
+      "nav_unit": 34.93,
+      "spread_bps": null,
+      "trade_count": 74,
+      "last_trade_time": "2026-03-02 15:20:24"
+    },
+    {
+      "ticker": "HETH",
+      "title": "Global Sustainability Leaders Currency Hedged ETF",
+      "premium_to_nav_pct": -1.2234385061171915,
+      "price": 15.34,
+      "nav_unit": 15.53,
+      "spread_bps": 240.02594875121585,
+      "trade_count": 48,
+      "last_trade_time": "2026-03-02 15:30:26"
+    },
+    {
+      "ticker": "HACK",
+      "title": "Global Cybersecurity ETF",
+      "premium_to_nav_pct": -1.1986301369863117,
+      "price": 11.54,
+      "nav_unit": 11.68,
+      "spread_bps": 69.20415224913502,
+      "trade_count": 762,
+      "last_trade_time": "2026-03-02 15:59:54"
+    },
+    {
+      "ticker": "ETHI",
+      "title": "Global Sustainability Leaders ETF",
+      "premium_to_nav_pct": -1.1811023622047223,
+      "price": 15.06,
+      "nav_unit": 15.24,
+      "spread_bps": 33.16749585406231,
+      "trade_count": 867,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "HQLT",
+      "title": "Global Quality Leaders Currency Hedged ETF",
+      "premium_to_nav_pct": -1.1504424778761124,
+      "price": 33.51,
+      "nav_unit": 33.9,
+      "spread_bps": null,
+      "trade_count": 21,
+      "last_trade_time": "2026-03-02 15:59:28"
+    },
+    {
+      "ticker": "CRYP",
+      "title": "Crypto Innovators ETF",
+      "premium_to_nav_pct": -1.1419249592169667,
+      "price": 6.06,
+      "nav_unit": 6.13,
+      "spread_bps": 515.2979066022549,
+      "trade_count": 237,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "GAME",
+      "title": "Video Games and Esports ETF",
+      "premium_to_nav_pct": -1.058201058201047,
+      "price": 14.96,
+      "nav_unit": 15.12,
+      "spread_bps": 1604.938271604938,
+      "trade_count": 58,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "ERTH",
+      "title": "Climate Change Innovation ETF",
+      "premium_to_nav_pct": -0.9784735812133238,
+      "price": 10.12,
+      "nav_unit": 10.22,
+      "spread_bps": 321.4807598636143,
+      "trade_count": 45,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "QMAX",
+      "title": "Nasdaq 100 Yield Maximiser Complex ETF",
+      "premium_to_nav_pct": -0.971572508096441,
+      "price": 27.52,
+      "nav_unit": 27.79,
+      "spread_bps": null,
+      "trade_count": 17,
+      "last_trade_time": "2026-03-02 15:14:49"
+    }
+  ],
+  "top_abs_premium_to_live_inav_pct": [
+    {
+      "ticker": "BBOZ",
+      "title": "Australian Equities Strong Bear Complex ETF",
+      "premium_to_live_inav_pct": 42.92534613161798,
+      "price": 28.44,
+      "live_inav": 19.8985,
+      "spread_bps": null,
+      "trade_count": 122,
+      "last_trade_time": "2024-06-07 16:00:00"
+    },
+    {
+      "ticker": "AUST",
+      "title": "Managed Risk Australian Shares Complex ETF",
+      "premium_to_live_inav_pct": -2.058828198168161,
+      "price": 18.51,
+      "live_inav": 18.8991,
+      "spread_bps": null,
+      "trade_count": 8,
+      "last_trade_time": "2026-03-02 15:01:53"
+    },
+    {
+      "ticker": "YANK",
+      "title": "Strong US Dollar Complex ETF",
+      "premium_to_live_inav_pct": -0.8567325310751328,
+      "price": 10.01,
+      "live_inav": 10.0965,
+      "spread_bps": 139.02681231380393,
+      "trade_count": 7,
+      "last_trade_time": "2026-03-02 15:01:49"
+    },
+    {
+      "ticker": "SMLL",
+      "title": "Australian Small Companies Select ETF",
+      "premium_to_live_inav_pct": 0.34403669724769603,
+      "price": 4.9,
+      "live_inav": 4.8832,
+      "spread_bps": 182.37082066869448,
+      "trade_count": 144,
+      "last_trade_time": "2026-03-02 15:50:05"
+    },
+    {
+      "ticker": "USD",
+      "title": "U.S. Dollar ETF",
+      "premium_to_live_inav_pct": -0.24761730075978372,
+      "price": 14.14,
+      "live_inav": 14.1751,
+      "spread_bps": 283.6879432624116,
+      "trade_count": 7,
+      "last_trade_time": "2026-03-02 15:15:58"
+    },
+    {
+      "ticker": "BEAR",
+      "title": "Australian Equities Bear Complex ETF",
+      "premium_to_live_inav_pct": -0.19085318442073618,
+      "price": 7.06,
+      "live_inav": 7.0735,
+      "spread_bps": 308.555399719496,
+      "trade_count": 26,
+      "last_trade_time": "2026-03-02 15:39:33"
+    },
+    {
+      "ticker": "QETH",
+      "title": "Ethereum ETF",
+      "premium_to_live_inav_pct": 0.18172498951587457,
+      "price": 19.35,
+      "live_inav": 19.3149,
+      "spread_bps": 379.31930371525095,
+      "trade_count": 51,
+      "last_trade_time": "2026-03-02 15:10:04"
+    },
+    {
+      "ticker": "YMAX",
+      "title": "Australian Top 20 Equities Yield Maximiser Complex ETF",
+      "premium_to_live_inav_pct": 0.17190791939716288,
+      "price": 7.75,
+      "live_inav": 7.7367,
+      "spread_bps": 51.74644243208283,
+      "trade_count": 158,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "HBRD",
+      "title": "Australian Hybrids Active ETF",
+      "premium_to_live_inav_pct": -0.128929881979567,
+      "price": 10.07,
+      "live_inav": 10.083,
+      "spread_bps": 19.84126984126942,
+      "trade_count": 164,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "AUDS",
+      "title": "Strong Australian Dollar Complex ETF",
+      "premium_to_live_inav_pct": 0.09086262706570203,
+      "price": 7.05,
+      "live_inav": 7.0436,
+      "spread_bps": 408.738548273432,
+      "trade_count": 53,
+      "last_trade_time": "2026-03-02 15:50:27"
+    },
+    {
+      "ticker": "OOO",
+      "title": "Crude Oil Index Currency Hedged Complex ETF",
+      "premium_to_live_inav_pct": -0.08982460563846661,
+      "price": 6.34,
+      "live_inav": 6.3457,
+      "spread_bps": 94.1915227629521,
+      "trade_count": 1811,
+      "last_trade_time": "2026-03-02 16:12:36"
+    },
+    {
+      "ticker": "QBTC",
+      "title": "Bitcoin ETF",
+      "premium_to_live_inav_pct": 0.0821326197042227,
+      "price": 18.4,
+      "live_inav": 18.3849,
+      "spread_bps": 677.34313468102,
+      "trade_count": 129,
+      "last_trade_time": "2026-03-02 15:59:51"
+    },
+    {
+      "ticker": "QAU",
+      "title": "Gold Bullion Currency Hedged ETF",
+      "premium_to_live_inav_pct": -0.037397773538849766,
+      "price": 42.5,
+      "live_inav": 42.5159,
+      "spread_bps": 154.67541598312553,
+      "trade_count": 493,
+      "last_trade_time": "2026-03-02 16:10:05"
+    },
+    {
+      "ticker": "HVST",
+      "title": "Australian Dividend Harvester Active ETF",
+      "premium_to_live_inav_pct": -0.024349370497156464,
+      "price": 13.96,
+      "live_inav": 13.9634,
+      "spread_bps": 64.49301325689707,
+      "trade_count": 83,
+      "last_trade_time": "2026-03-02 15:45:40"
+    }
+  ],
+  "potential_arb_candidates": [
+    {
+      "ticker": "HBRD",
+      "title": "Australian Hybrids Active ETF",
+      "premium_to_nav_pct": -0.5923000987166915,
+      "spread_bps": 19.84126984126942,
+      "trade_count": 164,
+      "volume": 298616,
+      "last_trade_time": "2026-03-02 16:10:05",
+      "quote_time": "2026-03-02 18:59:00"
+    },
+    {
+      "ticker": "NDQ",
+      "title": "Nasdaq 100 ETF",
+      "premium_to_nav_pct": -0.5038759689922401,
+      "spread_bps": 27.237354085603226,
+      "trade_count": 3961,
+      "volume": 692861,
+      "last_trade_time": "2026-03-02 16:10:05",
+      "quote_time": "2026-03-02 18:59:00"
+    }
+  ],
+  "potential_live_arb_candidates": [],
+  "stale_trade_candidates": [
+    {
+      "ticker": "GTUM",
+      "title": "Global Momentum ETF",
+      "minutes_before_1610_close_proxy": 304.18333333333334,
+      "last_trade_time": "2026-03-02 11:05:49",
+      "spread_bps": null,
+      "premium_to_nav_pct": -0.6529382219989888,
+      "trade_count": 9,
+      "volume": 6834
+    },
+    {
+      "ticker": "BBFD",
+      "title": "Geared Short US Treasury Bond Currency Hedged Complex ETF",
+      "minutes_before_1610_close_proxy": 303.81666666666666,
+      "last_trade_time": "2026-03-02 11:06:11",
+      "spread_bps": null,
+      "premium_to_nav_pct": -0.4424778761061843,
+      "trade_count": 1,
+      "volume": 27
+    },
+    {
+      "ticker": "GGFD",
+      "title": "Geared Long US Treasury Bond Currency Hedged Complex ETF",
+      "minutes_before_1610_close_proxy": 172.83333333333334,
+      "last_trade_time": "2026-03-02 13:17:10",
+      "spread_bps": 906.2272837412169,
+      "premium_to_nav_pct": 0.37383177570093906,
+      "trade_count": 4,
+      "volume": 466
+    },
+    {
+      "ticker": "28BB",
+      "title": "2028 Fixed Term Corporate Bond Active ETF",
+      "minutes_before_1610_close_proxy": 151.5,
+      "last_trade_time": "2026-03-02 13:38:30",
+      "spread_bps": null,
+      "premium_to_nav_pct": -0.16070711128967075,
+      "trade_count": 1,
+      "volume": 25
+    },
+    {
+      "ticker": "DBBF",
+      "title": "Ethical Diversified Balanced ETF",
+      "minutes_before_1610_close_proxy": 107.16666666666667,
+      "last_trade_time": "2026-03-02 14:22:50",
+      "spread_bps": 392.156862745098,
+      "premium_to_nav_pct": -0.03904724716906616,
+      "trade_count": 6,
+      "volume": 178
+    },
+    {
+      "ticker": "QFN",
+      "title": "Australian Financials Sector ETF",
+      "minutes_before_1610_close_proxy": 81.13333333333334,
+      "last_trade_time": "2026-03-02 14:48:52",
+      "spread_bps": 540.5405405405405,
+      "premium_to_nav_pct": -0.21668472372696757,
+      "trade_count": 27,
+      "volume": 1813411
+    },
+    {
+      "ticker": "TOLL",
+      "title": "FTSE Global Infrastructure Shares Currency Hedged ETF",
+      "minutes_before_1610_close_proxy": 69.71666666666667,
+      "last_trade_time": "2026-03-02 15:00:17",
+      "spread_bps": null,
+      "premium_to_nav_pct": -0.398839738941259,
+      "trade_count": 11,
+      "volume": 854
+    },
+    {
+      "ticker": "BBAB",
+      "title": "Geared Short Australian Government Bond Complex ETF",
+      "minutes_before_1610_close_proxy": 68.73333333333333,
+      "last_trade_time": "2026-03-02 15:01:16",
+      "spread_bps": null,
+      "premium_to_nav_pct": 0.09930486593843213,
+      "trade_count": 2,
+      "volume": 2
+    },
+    {
+      "ticker": "YANK",
+      "title": "Strong US Dollar Complex ETF",
+      "minutes_before_1610_close_proxy": 68.18333333333334,
+      "last_trade_time": "2026-03-02 15:01:49",
+      "spread_bps": 139.02681231380393,
+      "premium_to_nav_pct": 0.09999999999998899,
+      "trade_count": 7,
+      "volume": 1775
+    },
+    {
+      "ticker": "AUST",
+      "title": "Managed Risk Australian Shares Complex ETF",
+      "minutes_before_1610_close_proxy": 68.11666666666666,
+      "last_trade_time": "2026-03-02 15:01:53",
+      "spread_bps": null,
+      "premium_to_nav_pct": -0.3767491926802813,
+      "trade_count": 8,
+      "volume": 1191
+    },
+    {
+      "ticker": "US10",
+      "title": "U.S. Treasury Bond 7-10 Year Currency Hedged ETF",
+      "minutes_before_1610_close_proxy": 67.35,
+      "last_trade_time": "2026-03-02 15:02:39",
+      "spread_bps": null,
+      "premium_to_nav_pct": -0.13335873499714657,
+      "trade_count": 11,
+      "volume": 1231
+    }
+  ],
+  "errors": []
+}
